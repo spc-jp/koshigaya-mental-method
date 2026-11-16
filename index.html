@@ -136,11 +136,11 @@ body.bench-mode .mobile-nav button.bench-link{color:#9B070A}
 .help-entry:focus-visible,.help-close:focus-visible{outline:3px solid #f1bf65;outline-offset:3px}
 .help-overlay[hidden]{display:none!important}
 .help-overlay{position:fixed;inset:0;background:#172033ae;z-index:1000;display:grid;place-items:center;padding:12px}
-.help-panel{width:min(720px,100%);max-height:min(90vh,850px);overflow:auto;overscroll-behavior:contain;background:#fff;border-radius:20px;box-shadow:0 18px 60px #0004;color:#172033;position:relative}
-.help-heading{background:#9B070A;color:#fff;padding:23px 64px 21px 23px}
+.help-panel{width:min(720px,100%);max-height:min(90vh,850px);overflow:hidden;display:flex;flex-direction:column;overscroll-behavior:contain;background:#fff;border-radius:20px;box-shadow:0 18px 60px #0004;color:#172033;position:relative}
+.help-heading{background:#9B070A;color:#fff;padding:23px 64px 21px 23px;flex-shrink:0}
 .help-heading h2{font-size:23px;margin:0 0 7px}.help-heading p{font-size:14px;margin:0;line-height:1.7}
 .help-close{position:absolute;right:16px;top:18px;background:#fff;color:#8a0509;border:0;width:42px;height:42px;border-radius:50%;font-size:24px;cursor:pointer}
-.help-content{padding:22px 24px 28px;line-height:1.85;font-size:15px}
+.help-content{padding:22px 24px 28px;line-height:1.85;font-size:15px;min-height:0;overflow-y:auto;overscroll-behavior:contain}
 .help-content h3{font-size:18px;color:#92070A;border-left:4px solid #9B070A;padding-left:10px;margin:23px 0 10px}
 .help-content p{margin:10px 0}.help-content ul,.help-content ol{padding-left:1.5em;margin:8px 0 16px}.help-content li{margin:9px 0}
 .help-note{background:#fff7f2;border:1px solid #f2ded3;padding:13px;border-radius:12px;font-size:14px}
@@ -460,45 +460,47 @@ showGuide('quiet');
 <div class="help-heading"><h2 id="helpTitle">このアプリの使い方</h2><p>NEXT PLAY｜次の一歩へ。<br/>強くなる日も、立ち止まる日も。</p></div>
 <button aria-label="使い方を閉じる" class="help-close" onclick="closeHelp()" type="button">×</button>
 <div class="help-content">
-<h3>このアプリの目的</h3>
-<p>野球では、うまくいく日も、失敗して落ち込む日もあります。このアプリは、越谷ボーイズの選手が<strong>自分で考える力</strong>を育て、つらいときには<strong>自分の気持ちを大切にできるようにする</strong>ためのものです。</p>
-<p>「頑張らなきゃ」と無理をするためではありません。疲れたら休んで、困ったら誰かに話してもいい。自分のペースで使ってください。</p>
-<h3>① メンタルトレーニングの使い方（選手向け）</h3>
+<h3>このアプリについて</h3>
+<p><strong>「NEXT PLAY」は、野球で悩んだときに気持ちを整理し、安心して誰かに話すきっかけをつくるためのアプリです。</strong>中心となるのは、選手のメンタルケアを支える「こころのベンチ」です。</p>
+<p class="help-note">無理に元気になったり、野球を続けると決めたりしなくて大丈夫。つらい気持ちも大切にしながら、自分のペースで使ってください。</p>
+
+<h3>① こころのベンチ（選手向け）</h3>
 <ol>
-<li>上の<strong>「⚾ メンタルトレーニング」</strong>を押します。</li>
-<li>画面に出る「君ならどうする？」の質問を読みます。</li>
-<li>4つの答えから、自分がよいと思うものを1つ選びます。</li>
-<li>答えを選んだら、<strong>「考え方」「次の行動」「チームへの行動」</strong>を読んでみましょう。</li>
-<li><strong>「次の一球へ」</strong>で次の問題に進みます。前の問題に戻ったり、ランダムに出したりもできます。</li>
-<li><strong>「成長ストーリー」</strong>では、練習したいテーマを選べます。全15問ですが、1日1問だけでも大丈夫です。</li>
+<li>アプリを開くと、最初に<strong>「こころのベンチ」</strong>が表示されます。別の画面から戻るときは、画面下の<strong>「こころのベンチ」</strong>を押します。</li>
+<li><strong>「いま、どんな気持ち？」</strong>で、今の気持ちに近いものを選びます。選ぶだけでも大丈夫です。</li>
+<li><strong>「何がいちばん気になってる？」</strong>で、悩みに近いものを選ぶと、気持ちを整理するためのメッセージが読めます。</li>
+<li><strong>「先輩も、悩んだことがある」</strong>の文章も参考にできます。ここに掲載しているのは<strong>架空の例文</strong>で、実際の先輩の体験談ではありません。</li>
+<li>誰かに話したいときは、<strong>「いま伝えたいこと」</strong>に書いて（空欄でもOK）、<strong>「相談する言葉をつくる」</strong>を押します。できた文章をコピーし、信頼できる人に見せるかどうかは自分で決められます。</li>
+<li>最後に<strong>「今日の小さな一歩」</strong>から、できそうなことを選べます。「今日は休む」「今日は決めない」も選択肢です。</li>
 </ol>
-<p class="help-note">ここでは点数や他の人との競争よりも、「次はどうしよう？」と考えることを大切にしています。</p>
-<h3>② こころのベンチの使い方（選手向け）</h3>
+<p class="help-note"><strong>こころのベンチには、正解も点数もありません。</strong>「辞めたいかも」という気持ちも否定せず、必要なときは保護者・学校の先生・チーム外の大人など、安心して話せる相手を頼ってください。</p>
+
+<h3>② 父母・指導者の方へ</h3>
 <ol>
-<li>画面下の<strong>「こころのベンチ」</strong>を押します（最初から表示されています）。</li>
-<li><strong>「選手のみんなへ」</strong>を開きます。</li>
-<li><strong>「いま、どんな気持ち？」</strong>から、今の自分に近い気持ちを選んでみます。選ぶだけでもOKです。</li>
-<li>気になることがあれば、<strong>悩みの種類</strong>を選んでメッセージを読んでみましょう。</li>
-<li><strong>「先輩の声」</strong>の例を読んだり、今日の小さな一歩を考えたりできます。</li>
-<li>誰かに話したいときは<strong>相談メッセージ</strong>を作れます。送るかどうかは自分で決められます。</li>
+<li>画面下の<strong>「父母・指導者」</strong>を押します。</li>
+<li><strong>「元気がない」「練習を休みがち」「辞めたいと言った」</strong>など、気になる様子に近いものを選びます。</li>
+<li><strong>「最初のひと言」「できれば避けたい言葉」「その後、どうする？」</strong>を確認します。必要に応じて、声かけの例をコピーできます。</li>
+<li>答えを急がせたり、無理に引き止めたりせず、まず本人の話を聞いてください。子どもの安全が心配な場合は、学校や適切な専門家にも相談してください。</li>
 </ol>
-<p class="help-note">こころのベンチに<strong>正解・不正解はありません</strong>。「辞めたいかも」と思ったときも、一人で結論を出さなくて大丈夫です。信頼できる大人に話してみましょう。</p>
-<h3>③ 父母・指導者の方の使い方</h3>
+
+<h3>③ 今日の1問（選手向け）</h3>
 <ol>
-<li><strong>「こころのベンチ」</strong>を開き、<strong>「父母・指導者の方へ」</strong>を選びます。</li>
-<li>「元気がない」「練習を休みがち」など、気になる選手の様子を選びます。</li>
-<li><strong>声かけの例、避けたい言葉、声をかけた後の接し方</strong>を確認します。</li>
-<li>必要なら言葉をコピーして参考にしてください。ただし、同じ言葉がすべての子に合うわけではありません。</li>
-<li>答えを急がせず、本人の話をよく聞きましょう。つらさが続く場合や安全面で気になることがある場合は、学校や適切な専門家にも相談してください。</li>
+<li>画面下の<strong>「今日の1問」</strong>を押します。</li>
+<li><strong>「君ならどうする？」</strong>の質問を読み、4つの選択肢から自分の考えに近いものを選びます。</li>
+<li>回答後に表示される<strong>「考え方」「次の行動」「チームへの行動」</strong>を読み、次にできそうなことを考えます。</li>
+<li><strong>「次の一球へ」</strong>で次の問題に進めます。「前へ」「ランダム」や「成長ストーリー」で問題を選ぶこともできます。全15問ですが、1日1問だけでも十分です。</li>
 </ol>
-<h3>安心して使うための約束</h3>
+<p class="help-note">クイズは<strong>心の成長を考えるための補助</strong>です。正解・不正解で選手の価値や気持ちを評価するものではありません。</p>
+
+<h3>安心して使うために</h3>
 <ul>
-<li>アプリを使うかどうかは、選手自身が決めて大丈夫です。</li>
-<li>このテスト版では、こころのベンチに書いた悩みを<strong>チームへ自動送信しません</strong>。</li>
-<li>相談文は送信ボタンで勝手に送られることはありません。誰に話すか、自分で選べます。</li>
-<li>このアプリだけで問題を解決しようとせず、必要なときは周りの信頼できる人に頼ってください。</li>
+<li>使うかどうかも、誰に相談するかも、<strong>選手本人の気持ちを大切に</strong>してください。</li>
+<li>現在の「こころのベンチ」は、選んだ気持ちや入力した相談文を<strong>サーバーに送信・保存しません</strong>。ページを再読み込みすると、入力内容は消えます。</li>
+<li><strong>「相談する言葉をつくる」は自動送信ではありません。</strong>文章をコピーした後、送る・見せる相手は本人が選びます。共有端末やコピーした文章の取り扱いには気をつけてください。</li>
+<li>このアプリは<strong>相談受付窓口や緊急対応サービスではありません</strong>。いじめ、暴力、強い不安などがある場合は、一人で抱え込まず、すぐに信頼できる大人や適切な相談窓口に相談してください。</li>
+<li>「今日の1問」の<strong>回答済みの問題数は、同じブラウザ内に記録</strong>されます。こころのベンチで書いた悩みとは別の仕組みです。</li>
 </ul>
-<p class="help-note"><strong>ちょっと休んで、また次の一歩へ。</strong><br/>自分の気持ちも、仲間の気持ちも大切にしよう。</p>
+<p class="help-note"><strong>疲れたら、ちょっと座っていい。</strong><br/>野球が好きでも、つらい日はあるから。<br/>自分の気持ちを大切に、また次の一歩へ。</p>
 </div>
 </div>
 </div>
