@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>NEXT PLAY｜次の一歩へ。｜越谷ボーイズ</title>
+<title>NEXT PLAY｜こころのベンチ｜越谷ボーイズ</title>
 <link href="https://spc-jp.github.io/koshigaya-mental-method/favicon.png" rel="icon" type="image/png"/>
 <link href="https://spc-jp.github.io/koshigaya-mental-method/favicon.png" rel="shortcut icon" type="image/png"/>
 <link href="https://spc-jp.github.io/koshigaya-mental-method/favicon.png" rel="apple-touch-icon" sizes="180x180"/>
@@ -198,21 +198,102 @@ body.bench-mode .mobile-nav button.bench-link{color:#9B070A}
 .spc-example-badge{background:#f2efef;color:#777;border-radius:6px;padding:4px 9px;white-space:nowrap;font-size:10px}
 .spc-partner-features{text-align:center;color:#9a9a9a;font-size:10.5px;margin-top:9px;line-height:1.65}
 @media(max-width:540px){.spc-display-hint{border-radius:9px;font-size:10px}.spc-example-row{gap:5px;font-size:10px}.spc-example-badge{font-size:9px;padding:4px 6px}.spc-partner-features{font-size:9px}.spc-sponsor-message{font-size:11.5px}}
+<style>
+/* NEXT PLAY: mental-care-first mobile redesign (2026-11) */
+body{background:#F7F5F2;padding-bottom:84px}
+header{padding:12px 13px 14px;background:linear-gradient(120deg,#8C0B12 0%,#710A10 100%)}
+header .header-inner{gap:11px}
+header .header-logo{width:48px;height:48px;padding:3px;border-radius:12px}
+.logo-fallback{width:48px;height:48px;border-radius:12px;background:#fff;color:#85070d;display:grid;place-items:center;font-size:27px;flex-shrink:0}
+.logo-fallback[hidden]{display:none}
+.brand{font-size:18px;line-height:1.3}
+.hero-tagline{font-size:12px;margin-top:4px;font-weight:700}
+.hero-modes{font-size:11px;font-weight:650;margin-top:3px}
+header .sub{display:none}
+.help-entry{top:12px;right:12px;padding:7px 10px;font-size:12px}
+header .header-inner{padding-top:10px;padding-right:76px}
+.mode-tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding-top:14px}
+.mode-tab{padding:12px 7px;min-height:48px;font-size:14px}
+.bench-purpose{background:linear-gradient(165deg,#FFFBF7,#FFF7EF);border-bottom:1px solid #EDE2D8}
+.bench-purpose-inner{padding:17px 17px 15px}
+.bench-eyebrow{font-size:11px;font-weight:900;letter-spacing:.07em;color:#8E1317}
+.bench-purpose h1{margin:5px 0 4px;font-size:clamp(21px,3.7vw,27px);line-height:1.35;letter-spacing:.012em;color:#3A3640}
+.bench-purpose p#purposeCopy{margin:5px 0 12px;font-size:13.5px;line-height:1.65;color:#555D69}
+.audience-switch{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.audience-switch-btn{border:1px solid #D9CDC7;border-radius:12px;background:#fff;color:#414A57;font-size:13px;font-weight:850;padding:11px 7px;min-height:46px;cursor:pointer}
+.audience-switch-btn.active{color:#fff;background:#960E16;border-color:#960E16}
+.privacy-caption{font-size:10.5px;color:#67737B;line-height:1.5;margin:9px 1px 0}
+#benchArea{padding:11px 12px 22px}
+#benchFrame{width:100%;border:0;background:transparent;border-radius:0;display:block;min-height:700px}
+body:not(.bench-mode) #benchPurpose{display:none}
+body.bench-mode #trainingArea{display:none}
+body.bench-mode #benchArea{display:block}
+.mobile-nav{grid-template-columns:repeat(3,minmax(0,1fr));height:70px;padding-bottom:env(safe-area-inset-bottom);min-height:70px}
+.mobile-nav button{min-width:0;font-size:11px;line-height:1.25;min-height:62px;padding:8px 3px 7px}
+.mobile-nav span{font-size:23px;margin-bottom:4px}
+.mobile-nav button.active,body.bench-mode .mobile-nav button.active{color:#900A12;font-weight:900}
+body.bench-mode .mobile-nav button.bench-link:not(.active){color:#667085}
+#trainingArea{padding:12px 12px 25px}
+#trainingArea .card{margin-top:0!important;margin-bottom:11px}
+#trainingArea .q{font-size:18px}
+#trainingArea .choice{font-size:14px;min-height:53px}
+#trainingArea .actions{margin-top:12px}
+.spc-sponsor-area{margin-top:8px}
+.spc-sponsor-area + footer{padding-bottom:96px}
+@media(max-width:760px){
+ .mode-tabs{display:none}
+ #trainingArea .side .card:first-child{order:4}
+ #trainingArea .side .card:nth-child(2){order:5}
+ #trainingArea section>.card:nth-child(3){order:6}
+ #trainingArea section>.card:nth-child(4){order:7}
+ .bench-purpose-inner{padding:13px 15px 11px}
+ .bench-purpose h1{font-size:22px}
+ .bench-purpose p#purposeCopy{margin:4px 0 11px}
+}
+@media(min-width:761px){
+ body{padding-bottom:0}
+ header{padding:18px 16px}
+ header .header-inner{padding:0 90px 0 0}
+ header .header-logo{width:62px;height:62px}
+ .brand{font-size:23px}
+ .hero-tagline{font-size:15px}
+ .hero-modes{font-size:12px}
+ .bench-purpose-inner{padding:24px 20px 18px}
+ .bench-purpose h1{font-size:29px}
+ .audience-switch{max-width:460px}
+ .privacy-caption{font-size:12px}
+ #benchArea{padding:16px 14px 28px}
+ .spc-sponsor-area + footer{padding-bottom:24px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
-<body>
+<body class="bench-mode">
 <header><button aria-haspopup="dialog" class="help-entry" onclick="openHelp()" type="button">？ 使い方</button><div class="wrap header-inner">
-<img alt="越谷ボーイズ ロゴ" class="header-logo" src="https://spc-jp.github.io/koshigaya-mental-method/favicon.png"/>
+<img alt="越谷ボーイズ ロゴ" class="header-logo" src="https://spc-jp.github.io/koshigaya-mental-method/favicon.png" onerror="this.hidden=true;this.nextElementSibling.hidden=false"/><span class="logo-fallback" hidden aria-hidden="true">⚾</span>
 <div>
 <div class="brand">NEXT PLAY <span class="brand-divider">｜</span>次の一歩へ。</div>
 <div class="hero-tagline">強くなる日も、立ち止まる日も。</div>
-<div class="hero-modes">メンタルトレーニング × こころのベンチ</div>
+<div class="hero-modes">選手の心を支える、もうひとつのベンチ。</div>
 <div class="sub">越谷ボーイズ｜中学生・硬式野球のための心の成長サポート</div>
 </div>
 </div></header>
-<div aria-label="アプリの切り替え" class="mode-tabs" id="mainModeTabs" role="tablist">
-<button aria-controls="trainingArea" aria-selected="true" class="mode-tab active" id="tabTraining" onclick="switchMode('training')" role="tab" type="button">⚾ メンタルトレーニング</button>
-<button aria-controls="benchArea" aria-selected="false" class="mode-tab" id="tabBench" onclick="switchMode('bench')" role="tab" type="button">♡ こころのベンチ</button>
+<div aria-label="アプリのメニュー" class="mode-tabs" id="mainModeTabs">
+<button type="button" class="mode-tab active" id="tabBench" aria-pressed="true" onclick="showBenchAudience('player')">♡ こころのベンチ</button>
+<button type="button" class="mode-tab" id="tabTraining" aria-pressed="false" onclick="switchMode('training')">⚾ 今日の1問</button>
+<button type="button" class="mode-tab" id="tabParents" aria-pressed="false" onclick="showBenchAudience('parent')">☘ 父母・指導者</button>
+</div>
+<div class="bench-purpose" id="benchPurpose">
+  <div class="wrap bench-purpose-inner">
+    <div class="bench-eyebrow">♡ こころのベンチ</div>
+    <h1 id="purposeTitle">ひとりで抱えなくていい。</h1>
+    <p id="purposeCopy">野球が好きでも、つらい日はあるから。<br>いまの気持ちを、選ぶだけで大丈夫。</p>
+    <div class="audience-switch" role="group" aria-label="使う人を選ぶ">
+      <button type="button" class="audience-switch-btn active" id="playerSwitch" aria-pressed="true" onclick="showBenchAudience('player')">選手のみんなへ</button>
+      <button type="button" class="audience-switch-btn" id="parentSwitch" aria-pressed="false" onclick="showBenchAudience('parent')">父母・指導者の方へ</button>
+    </div>
+    <p class="privacy-caption" id="privacyCaption">選んだ気持ちはチームに送信されません。相談文も自動送信・保存されません。</p>
+  </div>
 </div>
 <main class="wrap" id="trainingArea">
 <div class="grid">
@@ -286,6 +367,29 @@ body.bench-mode .mobile-nav button.bench-link{color:#9B070A}
 .guide-copy{margin-top:15px;border:0;background:#9B070A;color:white;border-radius:12px;padding:12px 16px;min-height:44px;font:inherit;font-weight:800;cursor:pointer}
 .guide-status{font-size:12px;margin-left:10px;color:#346446}
 @media(min-width:700px){.guide-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+&lt;/style&gt;&lt;style&gt;
+/* Mobile-first integration: the outer page is the only app header. */
+html,body {background:transparent!important}
+header, .tabs, footer {display:none!important}
+main.container {width:100%!important;max-width:100%!important;margin-top:0!important;padding:0 0 6px!important}
+.panel {border-radius:18px;margin-bottom:12px;box-shadow:0 2px 12px rgba(56,40,33,.035)}
+.panel:first-child {border-color:#e1d5cd}
+.disclaimer {padding:5px 12px 12px;}
+@media(max-width:600px){
+ .panel{padding:17px 15px;margin-bottom:10px}
+ .panel h2{font-size:20px;margin:5px 0 7px}
+ .lead{font-size:13.5px;line-height:1.7;margin:0 0 12px}
+ .choice{min-height:62px;font-size:14px;padding:12px 7px}
+ .choices{gap:9px}
+ .tag{font-size:10.5px}
+ .response{padding:13px;font-size:14px;line-height:1.75}
+ .guide-grid{gap:9px}
+ .guide-choice{min-height:63px;font-size:13px}
+ .guide-result{padding:14px}
+ .guide-speech{font-size:15px}
+ .story{padding:14px}
+ textarea{font-size:16px}
+}
 &lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;header&gt;&lt;div class=&quot;container&quot;&gt;&lt;div class=&quot;topline&quot;&gt;&lt;div class=&quot;brand&quot;&gt;NEXT PLAY &lt;span style=&quot;font-weight:450&quot;&gt;/ 次の一歩へ。&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;version&quot;&gt;体験デモ Ver.3&lt;/span&gt;&lt;/div&gt;&lt;div aria-hidden=&quot;true&quot; class=&quot;hero-art&quot;&gt;⚾ 🌿&lt;/div&gt;&lt;h1&gt;こころのベンチ&lt;/h1&gt;&lt;p&gt;疲れたら、ちょっと座っていい。&lt;br/&gt;元気になったら、また次の一歩へ。&lt;br/&gt;野球が好きでも、つらい日はあるから。&lt;/p&gt;&lt;div class=&quot;hero-bottom&quot;&gt;&lt;a class=&quot;jump&quot; href=&quot;#check&quot;&gt;いまの気持ちを選ぶ&lt;/a&gt;&lt;a class=&quot;jump alt&quot; href=&quot;#voice&quot;&gt;先輩の声を読む&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/header&gt;&lt;main class=&quot;container&quot;&gt;&lt;div aria-label=&quot;対象者を選ぶ&quot; class=&quot;tabs&quot; role=&quot;tablist&quot;&gt;&lt;button aria-controls=&quot;player&quot; aria-selected=&quot;true&quot; class=&quot;tab active&quot; id=&quot;playerTab&quot; role=&quot;tab&quot; type=&quot;button&quot;&gt;選手のみんなへ&lt;/button&gt;&lt;button aria-controls=&quot;parent&quot; aria-selected=&quot;false&quot; class=&quot;tab&quot; id=&quot;parentTab&quot; role=&quot;tab&quot; type=&quot;button&quot;&gt;父母・指導者の方へ&lt;/button&gt;&lt;/div&gt;
 &lt;div aria-labelledby=&quot;playerTab&quot; class=&quot;audience active&quot; id=&quot;player&quot; role=&quot;tabpanel&quot;&gt;&lt;section class=&quot;panel&quot; id=&quot;check&quot;&gt;&lt;div class=&quot;tag&quot;&gt;01 / CHECK IN&lt;/div&gt;&lt;h2&gt;いま、どんな気持ち？&lt;/h2&gt;&lt;p class=&quot;lead&quot;&gt;どんな答えでも大丈夫。正解も点数もないよ。選ぶだけでOK。&lt;/p&gt;&lt;div class=&quot;choices&quot; id=&quot;moods&quot;&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;happy&quot;&gt;😊&lt;br/&gt;楽しい&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;tired&quot;&gt;😮‍💨&lt;br/&gt;疲れている&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;sad&quot;&gt;😔&lt;br/&gt;落ち込んでいる&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;quit&quot;&gt;💭&lt;br/&gt;辞めたいかも&lt;/button&gt;&lt;/div&gt;&lt;div aria-live=&quot;polite&quot; class=&quot;response&quot; id=&quot;moodResponse&quot;&gt;&lt;/div&gt;&lt;/section&gt;
 &lt;section class=&quot;panel&quot;&gt;&lt;div class=&quot;tag&quot;&gt;02 / FIND YOUR FEELING&lt;/div&gt;&lt;h2&gt;何がいちばん気になってる？&lt;/h2&gt;&lt;p class=&quot;lead&quot;&gt;理由がわからなくても大丈夫。近いものを一つ選んでみよう。&lt;/p&gt;&lt;div class=&quot;choices&quot; id=&quot;worries&quot;&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;skill&quot;&gt;⚾&lt;br/&gt;練習や実力&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;game&quot;&gt;🧢&lt;br/&gt;試合や出番&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;friends&quot;&gt;🤝&lt;br/&gt;仲間とのこと&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;adult&quot;&gt;🗣️&lt;br/&gt;大人とのこと&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;body&quot;&gt;🌙&lt;br/&gt;体の疲れ&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;home&quot;&gt;🏠&lt;br/&gt;家のこと・費用&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;other&quot;&gt;🌧️&lt;br/&gt;うまく言えない&lt;/button&gt;&lt;/div&gt;&lt;div aria-live=&quot;polite&quot; class=&quot;response&quot; id=&quot;worryResponse&quot;&gt;&lt;/div&gt;&lt;/section&gt;
@@ -293,7 +397,7 @@ body.bench-mode .mobile-nav button.bench-link{color:#9B070A}
 &lt;section class=&quot;panel&quot;&gt;&lt;div class=&quot;tag&quot;&gt;04 / TALK TO SOMEONE&lt;/div&gt;&lt;h2&gt;ひとりで抱えなくていい&lt;/h2&gt;&lt;p class=&quot;lead&quot;&gt;ここに書いたことを、誰かに見せる必要はないよ。でも話したいと思ったら、言葉をつくるお手伝いができる。&lt;/p&gt;&lt;label class=&quot;label&quot; for=&quot;memo&quot;&gt;いま伝えたいこと（書かなくてもOK）&lt;/label&gt;&lt;textarea id=&quot;memo&quot; maxlength=&quot;800&quot; placeholder=&quot;例：最近、練習に行くのがつらい。理由はまだうまく言えない。&quot;&gt;&lt;/textarea&gt;&lt;p class=&quot;note&quot;&gt;入力内容はサーバーへ送らず、保存もしません。ページを閉じたり更新したりすると消えます。共有端末では画面に注意してね。&lt;/p&gt;&lt;button class=&quot;action&quot; id=&quot;draft&quot; type=&quot;button&quot;&gt;相談する言葉をつくる&lt;/button&gt;&lt;div aria-live=&quot;polite&quot; class=&quot;sharebox&quot; id=&quot;draftResult&quot;&gt;&lt;/div&gt;&lt;button class=&quot;action outline&quot; id=&quot;copyDraft&quot; style=&quot;display:none&quot; type=&quot;button&quot;&gt;文章をコピーする&lt;/button&gt;&lt;button class=&quot;action ghost&quot; id=&quot;erase&quot; type=&quot;button&quot;&gt;入力・相談文を消す&lt;/button&gt;&lt;p class=&quot;status&quot; id=&quot;copyStatus&quot; role=&quot;status&quot;&gt;&lt;/p&gt;&lt;div class=&quot;callout&quot; style=&quot;margin-top:18px&quot;&gt;相談相手は、親、学校の先生、信頼できるコーチ、チームの外の大人でもいいよ。もし大人から怖い思いをさせられているなら、その人以外に話してね。&lt;strong&gt;辞めるかどうかも、急いで決めなくて大丈夫。&lt;/strong&gt;&lt;/div&gt;&lt;/section&gt;
 &lt;section class=&quot;panel&quot;&gt;&lt;div class=&quot;tag&quot;&gt;05 / SMALL STEP&lt;/div&gt;&lt;h2&gt;今日の小さな一歩&lt;/h2&gt;&lt;p class=&quot;lead&quot;&gt;頑張るだけが答えじゃない。いまできそうなことを選んでみよう。&lt;/p&gt;&lt;div class=&quot;choices&quot; id=&quot;steps&quot;&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;rest&quot;&gt;🌙&lt;br/&gt;今日は休む&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;talk&quot;&gt;🫶&lt;br/&gt;誰かに話す&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;good&quot;&gt;🌱&lt;br/&gt;できたことを探す&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot; class=&quot;choice&quot; data-key=&quot;wait&quot;&gt;☁️&lt;br/&gt;今日は決めない&lt;/button&gt;&lt;/div&gt;&lt;div aria-live=&quot;polite&quot; class=&quot;response&quot; id=&quot;stepResponse&quot;&gt;&lt;/div&gt;&lt;/section&gt;&lt;/div&gt;
 &lt;div aria-labelledby=&quot;parentTab&quot; class=&quot;audience&quot; id=&quot;parent&quot; role=&quot;tabpanel&quot;&gt;&lt;section class=&quot;panel guidance-section&quot; id=&quot;voiceGuide&quot;&gt;
-&lt;div class=&quot;tag&quot;&gt;FOR PARENTS &amp;amp; COACHES / VER.3 DEMO&lt;/div&gt;
+&lt;div class=&quot;tag&quot;&gt;FOR PARENTS &amp;amp; COACHES&lt;/div&gt;
 &lt;h2&gt;気になる様子から、声かけを考えよう&lt;/h2&gt;
 &lt;p class=&quot;lead&quot;&gt;選手の様子を選ぶと、最初のひと言と、その後の接し方のヒントが表示されます。答えを決めつけず、本人の話を聞くための参考にしてください。&lt;/p&gt;
 &lt;div aria-label=&quot;気になる選手の様子&quot; class=&quot;guide-grid&quot; id=&quot;guideChoices&quot; role=&quot;group&quot;&gt;
@@ -316,7 +420,7 @@ body.bench-mode .mobile-nav button.bench-link{color:#9B070A}
 &lt;section class=&quot;panel&quot;&gt;&lt;div class=&quot;tag&quot;&gt;AFTER THE FIRST WORD&lt;/div&gt;&lt;h2&gt;声をかけた後に大切なこと&lt;/h2&gt;
 &lt;ul class=&quot;bullets&quot;&gt;&lt;li&gt;答えを急かさず、「話してくれてありがとう」と伝える。&lt;/li&gt;&lt;li&gt;相談先は本人が安心できる大人を選べるようにする。指導者が原因の悩みなら、チーム外の大人でもよい。&lt;/li&gt;&lt;li&gt;体調不良や休みが続く場合は、保護者・学校・必要に応じ専門家と連携する。&lt;/li&gt;&lt;li&gt;いじめ、暴力、強い恐怖が疑われるときは、励ますだけで済ませず安全確保を優先する。&lt;/li&gt;&lt;li&gt;「辞めたい」という気持ちも否定せず、続ける・休む・離れる選択を本人と一緒に考える。&lt;/li&gt;&lt;/ul&gt;
 &lt;p class=&quot;note&quot;&gt;この機能は会話のヒントを示す試作品です。選手の状態を判定する機能や相談を受け付ける窓口ではありません。&lt;/p&gt;&lt;/section&gt;&lt;section class=&quot;panel&quot;&gt;&lt;div class=&quot;tag&quot;&gt;FOR PARENTS &amp;amp; COACHES&lt;/div&gt;&lt;h2&gt;「こころのベンチ」の目的&lt;/h2&gt;&lt;p class=&quot;lead&quot;&gt;選手を無理に引き止めるのではなく、つらい気持ちを言葉にして、安心して相談できるきっかけをつくるための試作アプリです。&lt;/p&gt;&lt;div class=&quot;callout&quot;&gt;&lt;strong&gt;目指すのは「退団の防止」だけではありません。&lt;/strong&gt;&lt;br/&gt;選手一人ひとりの気持ちを大切にして、安心して野球と向き合える環境をつくることです。&lt;/div&gt;&lt;/section&gt;&lt;section class=&quot;panel&quot;&gt;&lt;div class=&quot;tag&quot;&gt;HOW TO SUPPORT&lt;/div&gt;&lt;h2&gt;こんな声かけから&lt;/h2&gt;&lt;div class=&quot;example&quot;&gt;&lt;strong&gt;「練習に行きたくない」と言われたら&lt;/strong&gt;&lt;br/&gt;「そうなんだね。何かあった？ 今すぐ話さなくてもいいよ」&lt;/div&gt;&lt;div class=&quot;example&quot; style=&quot;margin-top:12px&quot;&gt;&lt;strong&gt;「野球を辞めたい」と言われたら&lt;/strong&gt;&lt;br/&gt;「話してくれてありがとう。何がつらいのか、一緒に整理しよう」&lt;/div&gt;&lt;div class=&quot;example&quot; style=&quot;margin-top:12px&quot;&gt;&lt;strong&gt;何も話してくれないときは&lt;/strong&gt;&lt;br/&gt;「話したくなったらいつでも聞くよ。別の大人に相談してもいいよ」&lt;/div&gt;&lt;p class=&quot;note&quot;&gt;つらさを軽く見たり、本人の意思を無視して説得したりしないことが大切です。&lt;/p&gt;&lt;/section&gt;&lt;section class=&quot;panel&quot;&gt;&lt;div class=&quot;tag&quot;&gt;NEXT STEP&lt;/div&gt;&lt;h2&gt;試作品への意見を集めましょう&lt;/h2&gt;&lt;p class=&quot;lead&quot;&gt;まずは選手・父母・指導者それぞれに、使いやすさや必要な支援を聞いてから正式版を検討します。&lt;/p&gt;&lt;ul class=&quot;bullets&quot;&gt;&lt;li&gt;選手：どの言葉が安心する？ 使いにくい場所は？&lt;/li&gt;&lt;li&gt;父母：家庭で困る場面は？ どんな声かけが役立つ？&lt;/li&gt;&lt;li&gt;指導者：選手を支えるために不足している仕組みは？&lt;/li&gt;&lt;li&gt;相談担当：相談を受けた後、誰がどのように対応する？&lt;/li&gt;&lt;/ul&gt;&lt;p class=&quot;note&quot;&gt;ヒアリングは任意とし、選手の気持ちや回答を評価・選抜・指導上の不利益につなげないことが前提です。&lt;/p&gt;&lt;/section&gt;&lt;section class=&quot;panel&quot;&gt;&lt;div class=&quot;tag&quot;&gt;PRIVACY &amp;amp; SAFETY&lt;/div&gt;&lt;h2&gt;運用前に決めたいこと&lt;/h2&gt;&lt;ul class=&quot;bullets&quot;&gt;&lt;li&gt;相談先は本人が選べるようにする&lt;/li&gt;&lt;li&gt;誰が相談を受け、いつ返事をするかを明確にする&lt;/li&gt;&lt;li&gt;本人の同意なく相談内容をチーム内に広めない（安全確保が必要な場合を除く）&lt;/li&gt;&lt;li&gt;実際の「先輩の声」は本人・必要に応じて保護者の同意を得て掲載する&lt;/li&gt;&lt;li&gt;深刻な悩みがあるときはアプリだけで対応せず、信頼できる大人や適切な専門窓口につなぐ&lt;/li&gt;&lt;/ul&gt;&lt;/section&gt;&lt;/div&gt;
-&lt;p class=&quot;disclaimer&quot;&gt;【企画デモ Ver.3】このHTMLは「NEXT PLAY｜次の一歩へ。」に追加する独立型の試作です。既存アプリの15問は含みません。入力内容の保存・集計・送信・LINE連携は行いません。緊急時の相談対応機能もありません。実運用前に相談体制と個人情報の扱いを整えてください。&lt;/p&gt;&lt;footer&gt;NEXT PLAY｜こころのベンチ Ver.3&lt;br/&gt;ちょっと休んで、また次の一歩へ。&lt;/footer&gt;&lt;/main&gt;&lt;script&gt;
+&lt;p class=&quot;disclaimer&quot;&gt;【試作版】こころのベンチは、気持ちを整理するための参考情報です。悩みを自動送信・保存する機能や緊急相談機能はありません。つらさが強いときは、信頼できる大人や適切な専門窓口に相談してください。&lt;/p&gt;&lt;footer&gt;NEXT PLAY｜こころのベンチ Ver.3&lt;br/&gt;ちょっと休んで、また次の一歩へ。&lt;/footer&gt;&lt;/main&gt;&lt;script&gt;
 'use strict';const moods={happy:'いいね。楽しい気持ちを大切にしよう。もちろん、楽しくない日があっても大丈夫。',tired:'おつかれさま。疲れた日は休んでいいよ。頑張り続けなくても、君の価値は変わらない。',sad:'落ち込んだんだね。無理に元気を出さなくていい。つらい気持ちを、そのまま大切にしていいよ。',quit:'「辞めたいかも」と思うほど、しんどいことがあるのかもしれないね。辞めることも続けることも、急いで決めなくていい。信頼できる人と一緒に考えてみよう。'};const worries={skill:'うまくできないと、くやしいよね。できなかったことだけでなく、今日少しでも変わったことを探してみよう。負担が大きいときは、練習のことを大人に相談していい。',game:'出番が少なくて、さみしい・くやしいと感じるのは自然なことだよ。気持ちを我慢せず、信頼できる人に話していい。',friends:'仲間のことでしんどいとき、ひとりで解決しなくていいよ。安心できる大人を頼っていい。いじめや嫌がらせがあるなら、無理に相手と直接話さなくても大丈夫。',adult:'大人の言葉や接し方がつらいときは、無理してその人に伝えなくていい。親、学校の先生、チームの外の大人など、別の安心できる人に話そう。',body:'体が疲れているなら、休息も必要だよ。痛みや体調の悪さが続くときは、保護者や医療の専門家に相談しよう。',home:'家のことやお金のことは、君ひとりが背負わなくていい。家族や信頼できる大人と一緒に考えることだよ。',other:'うまく言葉にできなくても大丈夫。「何となくつらい」だけでも、相談する理由になるよ。'};const steps={rest:'今日はゆっくり休んでね。休むことも、自分を大切にする行動だよ。',talk:'話してみようと思えたことが、ひとつの大切な一歩だよ。短いひと言でも十分。',good:'今日のできたことは、小さくても大切だよ。何も思いつかない日は、探さなくても大丈夫。',wait:'今日は決めない。それも立派な選択だよ。安心できるときに、少しずつ考えよう。'};let selectedMood='',selectedWorry='',selectedStep='',draftText='';function wire(id,table,out,save){document.querySelectorAll('#'+id+' .choice').forEach(b=&gt;b.addEventListener('click',()=&gt;{document.querySelectorAll('#'+id+' .choice').forEach(x=&gt;{x.classList.remove('selected');x.setAttribute('aria-pressed','false')});b.classList.add('selected');b.setAttribute('aria-pressed','true');save(b.dataset.key);let result=document.getElementById(out);result.textContent=table[b.dataset.key];result.classList.add('show')}))}wire('moods',moods,'moodResponse',v=&gt;selectedMood=v);wire('worries',worries,'worryResponse',v=&gt;selectedWorry=v);wire('steps',steps,'stepResponse',v=&gt;selectedStep=v);
 const tabs=[document.getElementById('playerTab'),document.getElementById('parentTab')],panels=[document.getElementById('player'),document.getElementById('parent')];function switchTab(i){tabs.forEach((t,j)=&gt;{let on=i===j;t.classList.toggle('active',on);t.setAttribute('aria-selected',String(on));panels[j].classList.toggle('active',on)});window.scrollTo({top:0,behavior:'instant'})}tabs.forEach((t,i)=&gt;t.addEventListener('click',()=&gt;switchTab(i)));
 const memo=document.getElementById('memo'),draftResult=document.getElementById('draftResult'),copyBtn=document.getElementById('copyDraft'),copyStatus=document.getElementById('copyStatus');document.getElementById('draft').addEventListener('click',()=&gt;{const txt=memo.value.trim();draftText='少し話を聞いてほしいことがあります。\n'+(txt?'今の気持ち：'+txt+'\n':'うまく説明できないけれど、少しつらいと感じています。\n')+'今すぐ答えを出すのではなく、まず話を聞いてもらえますか。';draftResult.textContent=draftText;draftResult.classList.add('show');copyBtn.style.display='block';copyStatus.textContent='この文章はまだ誰にも送られていません。'});copyBtn.addEventListener('click',async()=&gt;{try{await navigator.clipboard.writeText(draftText);copyStatus.textContent='文章をコピーしました。送る相手は自分で決めてね。'}catch(e){copyStatus.textContent='コピーできませんでした。表示された文章を選択してコピーしてください。'}});document.getElementById('erase').addEventListener('click',()=&gt;{memo.value='';draftText='';draftResult.textContent='';draftResult.classList.remove('show');copyBtn.style.display='none';copyStatus.textContent='入力した文章を消しました。';memo.focus()});if(location.hash==='#voice')switchTab(0);
@@ -371,7 +475,7 @@ showGuide('quiet');
 <p class="help-note">ここでは点数や他の人との競争よりも、「次はどうしよう？」と考えることを大切にしています。</p>
 <h3>② こころのベンチの使い方（選手向け）</h3>
 <ol>
-<li>上の<strong>「♡ こころのベンチ」</strong>を押します。</li>
+<li>画面下の<strong>「こころのベンチ」</strong>を押します（最初から表示されています）。</li>
 <li><strong>「選手のみんなへ」</strong>を開きます。</li>
 <li><strong>「いま、どんな気持ち？」</strong>から、今の自分に近い気持ちを選んでみます。選ぶだけでもOKです。</li>
 <li>気になることがあれば、<strong>悩みの種類</strong>を選んでメッセージを読んでみましょう。</li>
@@ -399,11 +503,9 @@ showGuide('quiet');
 </div>
 </div>
 <nav aria-label="スマホメニュー" class="mobile-nav">
-<button class="active" onclick="goTraining(null)"><span>⌂</span>ホーム</button>
-<button onclick="goTraining('question')"><span>⚾</span>今日の1問</button>
-<button onclick="goTraining('steps')"><span>↗</span>成長</button>
-<button onclick="goTraining('promise')"><span>★</span>約束</button>
-<button class="bench-link" onclick="switchMode('bench')"><span>♡</span>ベンチ</button>
+  <button class="bench-link active" id="navBench" type="button" aria-current="page" onclick="showBenchAudience('player')"><span aria-hidden="true">♡</span>こころのベンチ</button>
+  <button id="navMental" type="button" onclick="switchMode('training')"><span aria-hidden="true">⚾</span>今日の1問</button>
+  <button id="navParents" type="button" onclick="showBenchAudience('parent')"><span aria-hidden="true">☘</span>父母・指導者</button>
 </nav>
 <section aria-label="オフィシャル協賛企業のご案内" class="spc-sponsor-area">
 <div class="spc-sponsor-card">
@@ -477,11 +579,13 @@ function render(){
  const x=filtered[idx]; document.getElementById("category").textContent=x.c;
  document.getElementById("question").textContent=x.q;
  const choices=document.getElementById("choices");choices.innerHTML="";
- x.a.forEach((t,i)=>{let b=document.createElement("button");b.className="choice";b.textContent=(i+1)+". "+t;b.onclick=()=>answer(i,b,x);choices.appendChild(b)});
+ const displayOrder=x.a.map((_,i)=>i);
+ for(let k=displayOrder.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[displayOrder[k],displayOrder[j]]=[displayOrder[j],displayOrder[k]];}
+ displayOrder.forEach((optionIndex,position)=>{let b=document.createElement("button");b.className="choice";b.dataset.optionIndex=String(optionIndex);b.textContent=(position+1)+". "+x.a[optionIndex];b.onclick=()=>answer(optionIndex,b,x);choices.appendChild(b)});
  document.getElementById("feedback").className="feedback"; updateProgress();
 }
 function answer(i,b,x){
- document.querySelectorAll(".choice").forEach((el,j)=>{el.disabled=true;if(j===x.ok)el.classList.add("correct")});
+ document.querySelectorAll("#choices .choice").forEach(el=>{el.disabled=true;if(Number(el.dataset.optionIndex)===x.ok)el.classList.add("correct")});
  if(i!==x.ok)b.classList.add("wrong");
  const id=data.indexOf(x);solved.add(id);localStorage.setItem("nextplaySolved",JSON.stringify([...solved]));
  const f=document.getElementById("feedback");f.innerHTML=(i===x.ok?"<b>✓ いい判断です</b>":"<b>ここからがトレーニング</b>")+
@@ -511,40 +615,78 @@ function renderDailyMental(){
 renderDailyMental();
 
 
-// 同一ページ内に古い切り替えタブが重複挿入された場合は、
-// 最後のタブ（正式な切り替えタブ）だけを残す。
-(function removeDuplicateModeTabs(){
- const groups=[...document.querySelectorAll('.mode-tabs')];
- if(groups.length>1){groups.slice(0,-1).forEach(el=>el.remove());}
-})();
-
-function switchMode(mode){
- const bench = mode==='bench';
- document.body.classList.toggle('bench-mode',bench);
- document.querySelector('#mainModeTabs #tabBench').classList.toggle('active',bench);
- document.querySelector('#mainModeTabs #tabTraining').classList.toggle('active',!bench);
- document.querySelector('#mainModeTabs #tabBench').setAttribute('aria-selected',String(bench));
- document.querySelector('#mainModeTabs #tabTraining').setAttribute('aria-selected',String(!bench));
- document.querySelectorAll('.mobile-nav button').forEach(b=>b.classList.remove('active'));
- document.querySelector('.mobile-nav button'+(bench?'.bench-link':':first-child')).classList.add('active');
- history.replaceState(null,'',bench?'#kokoro-bench':'#mental');
- window.scrollTo({top:0,behavior:'instant'});
- fitBench();
-}
-function goTraining(target){
- switchMode('training');
- if(target){setTimeout(()=>{const el=target==='promise'?document.querySelector('.promise'):document.getElementById(target);el?.scrollIntoView({behavior:'smooth',block:'center'});},40)}
+// Three destinations: a calm bench, optional mental practice, and support for adults.
+let currentAudience='player';
+function syncNavigation(){
+ const bench=document.body.classList.contains('bench-mode');
+ const current=bench?(currentAudience==='parent'?'parents':'bench'):'training';
+ for(const [key,id] of [['bench','navBench'],['training','navMental'],['parents','navParents']]){
+  const el=document.getElementById(id);const active=key===current;
+  el.classList.toggle('active',active);
+  if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');
+ }
+ for(const [key,id] of [['bench','tabBench'],['training','tabTraining'],['parents','tabParents']]){
+  const el=document.getElementById(id);const active=key===current;
+  el.classList.toggle('active',active);el.setAttribute('aria-pressed',String(active));
+ }
+ const parent=currentAudience==='parent';
+ for(const [isParent,id] of [[false,'playerSwitch'],[true,'parentSwitch']]){
+  const el=document.getElementById(id);const active=isParent===parent;
+  el.classList.toggle('active',active);el.setAttribute('aria-pressed',String(active));
+ }
+ document.getElementById('purposeTitle').textContent=parent?'その一言が、安心につながる。':'ひとりで抱えなくていい。';
+ document.getElementById('purposeCopy').innerHTML=parent?
+  'お子さんの「いつもと違う」に気づいたとき。<br>話を聞くためのヒントをまとめました。':
+  '野球が好きでも、つらい日はあるから。<br>いまの気持ちを、選ぶだけで大丈夫。';
+ document.getElementById('privacyCaption').textContent=parent?
+  'このガイドは会話のヒントです。選手の気持ちを判定したり、相談を受信したりするものではありません。':
+  '選んだ気持ちはチームに送信されません。相談文も自動送信・保存されません。';
 }
 function fitBench(){
  const frame=document.getElementById('benchFrame');
- try { const doc=frame.contentDocument; if(doc) {const h=Math.max(doc.documentElement.scrollHeight,doc.body.scrollHeight);if(h>200) frame.style.height=(h+24)+'px';} } catch(e){}
+ try{
+  const doc=frame.contentDocument;
+  if(doc){
+   const main=doc.querySelector('main.container');
+   const h=main?Math.ceil(main.getBoundingClientRect().bottom+16):Math.ceil(doc.body.scrollHeight);
+   if(h>200 && Math.abs((parseFloat(frame.style.height)||0)-h)>2)frame.style.height=h+'px';
+  }
+ }catch(e){}
+}
+function applyAudienceToFrame(){
+ const frame=document.getElementById('benchFrame');
+ try{
+  const doc=frame.contentDocument;if(!doc)return;
+  const target=doc.getElementById(currentAudience==='parent'?'parentTab':'playerTab');
+  if(target&&target.getAttribute('aria-selected')!=='true')target.click();
+  requestAnimationFrame(fitBench);
+ }catch(e){}
+}
+function showBenchAudience(who){
+ currentAudience=who==='parent'?'parent':'player';
+ document.body.classList.add('bench-mode');
+ syncNavigation();applyAudienceToFrame();fitBench();
+ history.replaceState(null,'',currentAudience==='parent'?'#parents':'#kokoro-bench');
+ window.scrollTo({top:0,behavior:'instant'});
+}
+function switchMode(mode){
+ if(mode!=='training'){showBenchAudience('player');return;}
+ document.body.classList.remove('bench-mode');
+ syncNavigation();
+ history.replaceState(null,'','#mental');
+ window.scrollTo({top:0,behavior:'instant'});
+}
+function goTraining(target){
+ switchMode('training');
+ if(target){setTimeout(()=>{const el=target==='promise'?document.querySelector('.promise'):document.getElementById(target);el?.scrollIntoView({behavior:'smooth',block:'center'});},40);}
 }
 const benchFrame=document.getElementById('benchFrame');
 benchFrame.addEventListener('load',()=>{
- fitBench();
- try{const d=benchFrame.contentDocument;const ro=new ResizeObserver(()=>fitBench());ro.observe(d.body);ro.observe(d.documentElement);}catch(e){}
+ applyAudienceToFrame();fitBench();
+ try{const d=benchFrame.contentDocument;const ro=new ResizeObserver(fitBench);ro.observe(d.querySelector('main.container')||d.body);}catch(e){}
 });
 window.addEventListener('resize',fitBench);
-if(location.hash==='#kokoro-bench')switchMode('bench');
+if(location.hash==='#mental') switchMode('training');
+else showBenchAudience(location.hash==='#parents'?'parent':'player');
 </script>
 </body></html>
